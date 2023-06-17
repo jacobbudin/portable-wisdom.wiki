@@ -1,6 +1,6 @@
+# PyPI
 Portable Wisdom is available on PyPI as package [`portable-wisdom`](https://pypi.org/project/portable-wisdom/).
 
-## Publishing a new version
 1. Update the version key in `setup.py`.
 2. Commit the change using the message format: "x.y.z → x.y.z".
 3. Tag the commit using the format: "vx.y.z".
@@ -11,3 +11,11 @@ Portable Wisdom is available on PyPI as package [`portable-wisdom`](https://pypi
    - The release title should be "vx.y.z".
    - For description, list the changes.
    - Upload the version's build files.
+
+
+# Docker Hub
+Portable Wisdom is available on Docker Hub as [`jacobbudin/portable-wisdom`](https://hub.docker.com/repository/docker/jacobbudin/portable-wisdom/general).
+```
+$ docker build -t portable-wisdom .
+$ docker push jacobbudin/portable-wisdom
+```
